@@ -1,0 +1,51 @@
+﻿# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+.venv-py315/
+venv/
+env/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local databases and application data
+*.db
+*.sqlite
+*.sqlite3
+quarantine/stored/
+
+# Backup files
+*.bak
+*.backup
+*.spec.bak
+main_backup.py
+test.txt
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
+project_structure.txt
